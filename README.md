@@ -1,5 +1,4 @@
 # pandas-data-preprocessing
-Data cleaning and preprocessing using Python and Pandas
 Pandas Data Pre-processing
 
 Objective
@@ -37,3 +36,43 @@ Successfully performed data preprocessing and prepared the dataset for machine l
 Author
 
 Ayush Choudhary
+
+Day 2 - Task 2: Exploratory Data Visualizations
+
+Project Overview
+
+This project focuses on exploring a dataset using Python visualization libraries.
+
+Tools Used
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Google Colab
+
+Tasks Completed
+
+1. Created a sample dataset.
+2. Implemented input validation.
+3. Generated a correlation heatmap.
+4. Created feature distribution curves.
+5. Generated scatter plots.
+6. Saved charts as PNG images.
+
+Input Validation
+
+The project checks for:
+
+- Empty datasets.
+- Missing required columns.
+- Missing values.
+
+Output
+
+All generated charts are saved in the "charts" folder.
+
+Conclusion
+
+This project helped me understand exploratory data analysis and visualize relationships between different dataset features using Python.
